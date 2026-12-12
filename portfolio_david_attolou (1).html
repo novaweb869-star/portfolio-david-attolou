@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio de David Attolou, fondateur de Nova Web Studio, créateur de solutions web et de projets numériques au Bénin.">
+<meta name="theme-color" content="#080b12">
+<title>David Attolou — Entrepreneur numérique & créateur web</title>
+<style>
+:root{--bg:#080b12;--panel:#101622;--panel2:#0c121d;--text:#f3f6fc;--muted:#a4afc1;--blue:#4d8dff;--cyan:#63d5ff;--line:rgba(164,183,214,.16);--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 5%,rgba(35,104,210,.18),transparent 35%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:850;letter-spacing:.08em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:13px}.navlinks a:hover{color:white}
+.hero{padding:104px 0 88px;display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:750}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--blue)}.lead{font-size:18px;color:#c1cad8;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{padding:12px 19px;border-radius:9px;border:1px solid var(--line);font-weight:700;font-size:14px}.primary{background:linear-gradient(110deg,#3979f6,#35b7ed);border:0;color:#06101d}.secondary{background:rgba(255,255,255,.03)}.hero-card{position:relative;padding:30px;border:1px solid rgba(99,213,255,.25);border-radius:22px;background:linear-gradient(145deg,rgba(23,39,63,.92),rgba(12,18,29,.92));box-shadow:0 25px 80px rgba(0,0,0,.3);overflow:hidden}.hero-card:before{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:rgba(55,133,255,.17);filter:blur(3px);right:-90px;top:-90px}.monogram{font-size:74px;font-weight:900;letter-spacing:-.08em;line-height:1;color:white}.monogram span{color:var(--cyan)}.hero-card p{color:var(--muted);font-size:14px;margin:18px 0 0}.mini-label{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--cyan)}
+section{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:30px}.section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.04em;margin:8px 0 0}.section-head p{color:var(--muted);max-width:440px;margin:0;font-size:14px}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px}.about-grid p{color:#c1cad8;margin-top:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:19px;border:1px solid var(--line);background:var(--panel2);border-radius:13px}.fact strong{display:block;font-size:14px}.fact span{color:var(--muted);font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{padding:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,var(--panel),var(--panel2));min-height:220px;display:flex;flex-direction:column}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.tag{font-size:10px;color:var(--cyan);border:1px solid rgba(99,213,255,.28);padding:5px 9px;border-radius:30px;letter-spacing:.08em;text-transform:uppercase}.project h3{font-size:21px;margin:0 0 8px}.project p{color:var(--muted);font-size:14px;margin:0 0 18px}.project a{margin-top:auto;color:var(--cyan);font-size:13px;font-weight:750}.project a:hover{color:white}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:10px 14px;border-radius:8px;background:#101a29;border:1px solid var(--line);font-size:13px;color:#d6dfed}
+.vision{padding:34px;border-radius:18px;border:1px solid rgba(77,141,255,.3);background:linear-gradient(120deg,rgba(42,91,171,.18),rgba(15,24,39,.7))}.vision blockquote{font-size:clamp(22px,3vw,32px);line-height:1.35;letter-spacing:-.025em;margin:0}.vision p{color:var(--muted);font-size:13px;margin:17px 0 0}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:32px;border-radius:18px;background:linear-gradient(110deg,#1d4d9c,#16355e 65%,#102033)}.contact h2{font-size:30px;line-height:1.15;margin:0 0 8px}.contact p{margin:0;color:#d1e0f4;font-size:14px}.contact .btn{background:white;color:#102039;border:0;white-space:nowrap}
+footer{padding:28px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){.navlinks{gap:13px;font-size:11px}.hero{grid-template-columns:1fr;padding:72px 0 62px;gap:35px}.hero-card{max-width:430px}.about-grid,.cards{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:14px}.contact{display:block}.contact .btn{display:inline-block;margin-top:20px}}
+@media(max-width:430px){.wrap{width:min(var(--max),calc(100% - 28px))}.navlinks a:nth-child(2){display:none}.hero h1{font-size:43px}.hero{padding-top:58px}section{padding:58px 0}footer{display:block}footer span{display:block;margin-top:6px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav aria-label="Navigation principale">
+<a class="brand" href="#accueil">DAVID<span>.</span>ATTolou</a>
+<div class="navlinks"><a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div>
+</nav>
+</header>
+<main>
+<div class="wrap">
+<section class="hero" id="accueil" style="border:0">
+<div>
+<div class="eyebrow">Entrepreneur numérique · Cotonou, Bénin</div>
+<h1>Je transforme<br>les idées en <span>solutions.</span></h1>
+<p class="lead">Je suis David Attolou, fondateur de Nova Web Studio. Je conçois des expériences web et j'expérimente des produits numériques avec une ambition : rendre la technologie utile, accessible et concrète.</p>
+<div class="actions"><a class="btn primary" href="#projets">Découvrir mes projets ↗</a><a class="btn secondary" href="#apropos">Mon parcours</a></div>
+</div>
+<div class="hero-card">
+<div class="mini-label">Profil & démarche</div>
+<div class="monogram">D<span>A</span>.</div>
+<p>Curiosité, apprentissage par la pratique et création de produits numériques. Du besoin concret à la première version utilisable.</p>
+</div>
+</section>
+
+<section id="apropos">
+<div class="section-head"><div><div class="eyebrow">01 / À propos</div><h2>Un bâtisseur avant tout.</h2></div><p>Un parcours entrepreneurial en construction, guidé par l'expérimentation et la volonté de résoudre des problèmes réels.</p></div>
+<div class="about-grid">
+<div>
+<p>Je développe mon activité dans le numérique depuis le Bénin. À travers Nova Web Studio, je travaille sur la création de sites web, de boutiques en ligne et d'outils destinés aux petites activités commerciales.</p>
+<p>Je préfère apprendre en réalisant : concevoir une solution, la tester, corriger ce qui ne fonctionne pas et la faire évoluer à partir des usages. Mon intérêt va du commerce en ligne au SaaS, en passant par le développement logiciel et les nouvelles possibilités offertes par l'intelligence artificielle.</p>
+<p>Je construis progressivement mon expérience, projet après projet, avec l'envie de participer au développement de solutions technologiques pensées pour les réalités africaines.</p>
+</div>
+<div class="facts">
+<div class="fact"><strong>Nova Web Studio</strong><span>Fondateur</span></div>
+<div class="fact"><strong>Bénin</strong><span>Base de travail : Cotonou</span></div>
+<div class="fact"><strong>Web & SaaS</strong><span>Domaines de création</span></div>
+<div class="fact"><strong>Apprentissage pratique</strong><span>Construire, tester, améliorer</span></div>
+</div>
+</div>
+</section>
+
+<section id="projets">
+<div class="section-head"><div><div class="eyebrow">02 / Réalisations</div><h2>Des idées mises en pratique.</h2></div><p>Quelques projets réalisés ou développés dans le cadre de mon parcours. Les liens publics sont indiqués lorsqu'ils sont disponibles.</p></div>
+<div class="cards">
+<article class="project">
+<div class="project-top"><span class="tag">SaaS · E-commerce</span><span>01</span></div>
+<h3>Mini Boutique</h3>
+<p>Une solution de création et de gestion de boutiques en ligne, pensée pour permettre à plusieurs vendeurs de présenter leurs produits et de recevoir des commandes.</p>
+<a href="https://mini-boutique-benin.netlify.app/" target="_blank" rel="noopener">Voir le projet ↗</a>
+</article>
+<article class="project">
+<div class="project-top"><span class="tag">E-commerce</span><span>02</span></div>
+<h3>Tina Fashion MAVIRA</h3>
+<p>Projet de boutique en ligne pour une activité de mode : présentation de produits, gestion de catalogue et parcours de commande adaptés au commerce.</p>
+<span class="mini-label">Projet client · lien public non communiqué</span>
+</article>
+<article class="project">
+<div class="project-top"><span class="tag">Web · Restauration</span><span>03</span></div>
+<h3>Cool Cariba</h3>
+<p>Une vitrine web de démonstration pour un restaurant, conçue pour présenter son univers et faciliter la découverte de son offre.</p>
+<a href="https://novaweb869-star.github.io/-cool-cariba/" target="_blank" rel="noopener">Voir la démonstration ↗</a>
+</article>
+<article class="project">
+<div class="project-top"><span class="tag">Expérimentation</span><span>04</span></div>
+<h3>Explorations numériques</h3>
+<p>Expérimentations autour du développement d'applications, de l'édition vidéo mobile et de la création de contenus assistée par les outils numériques.</p>
+<span class="mini-label">Recherche & apprentissage continu</span>
+</article>
+</div>
+</section>
+
+<section id="competences">
+<div class="section-head"><div><div class="eyebrow">03 / Domaines de travail</div><h2>Ce que je construis.</h2></div><p>Des compétences développées au fil des projets et de la pratique. Cette liste décrit mes domaines de travail, pas une certification officielle.</p></div>
+<div class="skills">
+<span class="skill">Création de sites web</span><span class="skill">Boutiques en ligne</span><span class="skill">Conception de SaaS</span><span class="skill">Gestion de produits & catalogues</span><span class="skill">Supabase</span><span class="skill">Netlify</span><span class="skill">GitHub</span><span class="skill">Développement web mobile</span><span class="skill">Outils d'IA créative</span><span class="skill">Montage vidéo mobile</span>
+</div>
+</section>
+
+<section>
+<div class="vision">
+<div class="eyebrow">04 / Ma vision</div>
+<blockquote>« Ne pas seulement parler de possibilités : créer, tester et montrer ce qui devient possible. »</blockquote>
+<p>Mon ambition est de contribuer à un écosystème où davantage de personnes peuvent transformer leurs idées en réalisations numériques.</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<div><h2>Une idée à concrétiser ?</h2><p>Je suis ouvert aux échanges, aux collaborations et aux projets web qui répondent à un besoin concret.</p></div>
+<a class="btn" href="mailto:?subject=Échange%20sur%20un%20projet%20web">Me contacter par e-mail ↗</a>
+</div>
+</section>
+</div>
+</main>
+<footer class="wrap"><span>© 2026 David Attolou</span><span>Fondateur de Nova Web Studio · Bénin</span></footer>
+</body>
+</html>
